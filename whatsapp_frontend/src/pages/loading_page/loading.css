@@ -1,0 +1,30 @@
+#body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container{
+    width: 200px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ecfafa;
+    font-size: 22px;
+    font-family: var(--font-family-primary);
+}
+
+
+.bottom-icon-text{
+    display: flex;
+    justify-content: space-around;
+    gap: 8px;
+    align-items: center;
+    font-size: 14px;
+    color: #a2a2a2;
+}

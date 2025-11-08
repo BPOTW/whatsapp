@@ -1,0 +1,77 @@
+.chat-bottom-msg-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #242626;
+  padding: 8px 12px;
+  border-radius: 30px;
+  width: 92%;
+  height: 40px;
+  margin: auto;
+  position: absolute;
+  bottom: 15px;
+  left: 50%; /* move to middle of parent */
+  transform: translateX(-50%);
+}
+
+.chat-bottom-msg-bar svg {
+  flex: 0 0 20px;
+  opacity: 0.85;
+}
+.chat-bottom-msg-bar input {
+  border: 0;
+  outline: none;
+  background: transparent;
+  font-size: 17px;
+  color: #e6e3dc;
+  width: 90%;
+  /* background-color: aqua; */
+  /* display: none; */
+}
+
+.chat-bottom-msg-bar input::placeholder {
+  color: #c4bfad;
+}
+
+.bottom-emoji-icon-div,
+.bottom-add-icon-div {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom-send-icon-div {
+  margin-right: 0px;
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #21c063;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom-mic-icon-div {
+  margin-right: 0px;
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottom-mic-icon-div:hover {
+  background-color: #21c063;
+}
+
+.bottom-emoji-icon-div:hover {
+  background-color: #21c063;
+}
+
+.bottom-add-icon-div:hover {
+  background-color: #21c063;
+}
